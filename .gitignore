@@ -1,0 +1,5 @@
+*.skill
+.DS_Store
+council-transcript-*.md
+council-report-*.html
+opportunity-tracker-*.md
