@@ -45,5 +45,4 @@ For the full council experience, also install [llm-council](https://github.com/t
 
 ## Credits
 
-- Methodology: a serial founder's r/startups blueprint ("I'm a Serial Founder. Here's how I come up with Business Ideas.")
 - Council methodology: [Andrej Karpathy's LLM Council](https://x.com/karpathy), skill by [@tenfoldmarc](https://github.com/tenfoldmarc/llm-council-skill)
